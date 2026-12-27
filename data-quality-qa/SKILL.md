@@ -101,3 +101,11 @@ Keep `Candidate` until the discrepancy reproduces and a control record behaves c
 - Evidence is redacted
 - Test data cleanup is verified
 - Coverage gaps remain visible
+
+## Focused QA methods
+
+Select only the method matching the request. Read its sibling skill by name when available. Keep this workflow’s scope, output contract and evidence rules.
+
+- Check invariants across concurrent business state changes → `business-state-consistency-testing`
+- Reconcile totals and records across views or datasets → `data-reconciliation-testing`
+- Define an independent expected result for a test → `test-oracle-design`

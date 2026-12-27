@@ -45,3 +45,12 @@ Return pretty JSON containing `decision`, `passed`, `errors`, `warnings`, `gates
 - [Senior QA operating model](../qa-run/references/SENIOR-QA-OPERATING-MODEL.md)
 - [Release quality metrics packet](../qa-run/references/RELEASE-QUALITY-METRICS.md)
 - [Deterministic release evaluator](scripts/evaluate_release.py)
+
+## Focused QA methods
+
+Select only the method matching the request. Read its sibling skill by name when available. Keep this workflow’s scope, output contract and evidence rules.
+
+- Trace the impact of a requirement or configuration change → `change-impact-analysis`
+- Audit links between requirements and test evidence → `requirement-traceability-analysis`
+- Consolidate QA reports from different roles → `multi-role-quality-synthesis`
+- Select regression coverage from a proposed change → `change-to-regression`

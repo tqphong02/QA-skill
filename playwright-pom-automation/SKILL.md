@@ -125,3 +125,9 @@ Use component/API/contract tests for deterministic lower-level rules and keep UI
 - No raw selector in specs, placeholder, secret, `test.only()`, unowned mutable data or shared runtime JSON
 - CI delivery additionally preserves retry evidence, flaky classification, duration/coverage/browser gates and selected platform credentials
 - Provider usage is recorded by stage when available: `testcase_generation`, `selector_discovery`, `pom_generation`, `repair`; never report a source-size estimate as actual model usage
+
+## Focused QA methods
+
+Select only the method matching the request. Read its sibling skill by name when available. Keep this workflow’s scope, output contract and evidence rules.
+
+- Select regression coverage from a proposed change → `change-to-regression`

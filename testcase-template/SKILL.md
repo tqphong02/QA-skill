@@ -105,3 +105,16 @@ For API source files, always run `scripts/import-api-spec.py` first and stop whi
 - Content is Vietnamese, has no trailing prose period and no emoji/icon
 - RBAC sheet always exists; write `N/A` when RBAC is outside scope
 - Read back every generated artifact before handoff
+
+## Focused QA methods
+
+Select only the method matching the request. Read its sibling skill by name when available. Keep this workflow’s scope, output contract and evidence rules.
+
+- Find rare combinations and operation ordering risks → `edge-case-discovery`
+- Design decision tables for interacting business rules → `decision-table-testing`
+- Audit links between requirements and test evidence → `requirement-traceability-analysis`
+- Design tests for allowed and rejected state changes → `state-transition-testing`
+- Define an independent expected result for a test → `test-oracle-design`
+- Test end-to-end handoffs across roles and modules → `business-workflow-testing`
+- Review acceptance criteria for measurable outcomes → `acceptance-criteria-review`
+- Audit boundary coverage in existing tests → `test-boundary-coverage-review`

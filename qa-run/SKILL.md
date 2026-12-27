@@ -251,3 +251,13 @@ Write runtime artifacts only under the tested project (`cwd` or `QA_DATA_DIR`). 
 - [testcase-template execution contract](../testcase-template/references/execution-contract.md) — structured steps shared by Sheet execution and POM automation
 - [doc-to-md](../doc-to-md/SKILL.md) — convert PDF/DOCX to MD for AI to read spec
 - [mobile-qa](../mobile-qa/SKILL.md) — native Android/iOS Appium execution and authorized proxy interception
+
+## Focused QA methods
+
+Select only the method matching the request. Read its sibling skill by name when available. Keep this workflow’s scope, output contract and evidence rules.
+
+- Find rare combinations and operation ordering risks → `edge-case-discovery`
+- Check invariants across concurrent business state changes → `business-state-consistency-testing`
+- Design tests for allowed and rejected state changes → `state-transition-testing`
+- Reconcile totals and records across views or datasets → `data-reconciliation-testing`
+- Test end-to-end handoffs across roles and modules → `business-workflow-testing`

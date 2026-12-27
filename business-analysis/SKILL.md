@@ -182,3 +182,16 @@ This HTML is optional and derived. The required `.xmind`, Q&A Markdown and Q&A E
 - [scripts/export-requirements.py](scripts/export-requirements.py) for the browser traceability handoff
 - [examples/sample-analysis.json](examples/sample-analysis.json) for a cross-model example
 - [Graphify and effective HTML integration](../qa-run/references/GRAPHIFY-EFFECTIVE-HTML.md) for optional source graph candidates and interactive HTML companions
+
+## Focused QA methods
+
+Select only the method matching the request. Read its sibling skill by name when available. Keep this workflow’s scope, output contract and evidence rules.
+
+- Map stories to examples and unanswered questions → `example-mapping`
+- Check whether individual claims can be tested → `spec-testability-heuristics`
+- Review requirement quality before refinement → `requirements-review`
+- Compare requirements across documents and versions → `requirement-consistency-analysis`
+- Trace the impact of a requirement or configuration change → `change-impact-analysis`
+- Design decision tables for interacting business rules → `decision-table-testing`
+- Extract atomic rules from contracts and workflows → `business-rule-extraction`
+- Review acceptance criteria for measurable outcomes → `acceptance-criteria-review`
